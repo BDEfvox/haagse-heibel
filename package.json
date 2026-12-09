@@ -21,7 +21,7 @@
     "three": "^0.187.0"
   },
   "devDependencies": {
-    "@turf/bbox-clip": "^7.4.0",
+    "@turf/bbox-clip": "^7.5.1",
     "geotiff": "^3.0.5",
     "pngjs": "^7.0.0",
     "polylabel": "^2.1.0",
